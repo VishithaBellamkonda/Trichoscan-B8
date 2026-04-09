@@ -1,0 +1,38 @@
+=== FULL TRACEBACK ===
+Traceback (most recent call last):
+  File "d:\hair\test_analyse.py", line 12, in <module>
+    result = analyse(img)
+  File "D:\hair\app.py", line 356, in analyse
+    chart_d = make_chart(result["density_probs"], "Hair Density",  "density")
+  File "D:\hair\app.py", line 212, in make_chart
+    ax.set_xlabel("Confidence (%)", color=LABEL_CLR, fontsize=9, fontfamily="sans-serif")
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\hair\.venv\Lib\site-packages\matplotlib\axes\_base.py", line 3645, in set_xlabel
+    return self.xaxis.set_label_text(xlabel, fontdict, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\hair\.venv\Lib\site-packages\matplotlib\axis.py", line 1902, in set_label_text
+    self.label.update(kwargs)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\hair\.venv\Lib\site-packages\matplotlib\text.py", line 205, in update
+    ret.extend(super().update(kwargs))
+               ~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\hair\.venv\Lib\site-packages\matplotlib\artist.py", line 1223, in update
+    return self._update_props(
+           ~~~~~~~~~~~~~~~~~~^
+        props, "{cls.__name__!r} object has no property {prop_name!r}")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\hair\.venv\Lib\site-packages\matplotlib\artist.py", line 1209, in _update_props
+    ret.append(func(v))
+               ~~~~^^^
+  File "D:\hair\.venv\Lib\site-packages\matplotlib\text.py", line 1006, in set_color
+    mpl.colors._check_color_like(color=color)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\hair\.venv\Lib\site-packages\matplotlib\colors.py", line 249, in _check_color_like
+    raise ValueError(
+    ...<6 lines>...
+        f"and pairs combining one of the above with an alpha value")
+ValueError: 'rgba(255,255,255,0.55)' is not a valid value for color: supported inputs are (r, g, b) and (r, g, b, a) 0-1 float tuples; '#rrggbb', '#rrggbbaa', '#rgb', '#rgba' strings; named color strings; string reprs of 0-1 floats for grayscale values; 'C0', 'C1', ... strings for colors of the color cycle; and pairs combining one of the above with an alpha value
+
+Error type: ValueError
+Error msg: 'rgba(255,255,255,0.55)' is not a valid value for color: supported inputs are (r, g, b) and (r, g, b, a) 0-1 float tuples; '#rrggbb', '#rrggbbaa', '#rgb', '#rgba' strings; named color strings; string reprs of 0-1 floats for grayscale values; 'C0', 'C1', ... strings for colors of the color cycle; and pairs combining one of the above with an alpha value
+=== END ===
